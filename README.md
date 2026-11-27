@@ -22,7 +22,17 @@ An end-to-end pipeline that collects hourly weather for five Pakistani cities fr
 👉 **[View the repository](https://github.com/<your-username>/weather-pipeline)** (architecture diagram and setup instructions in the README)
 
 ## 🧰 Tech I use
-
+<h3>🛠️ Technologies & Tools</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" height="45"/>
+  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" height="45"/>
+  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" height="45"/>
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" height="45"/>
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="45"/>
+  <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" height="45"/>
+  <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" height="45"/>
+  <img src="https://skillicons.dev/icons?i=django" alt="Django" height="45"/>
+</p>
 | Area | Tools |
 |---|---|
 | Languages | Python, SQL |
