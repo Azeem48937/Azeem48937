@@ -63,3 +63,24 @@ I update this list as each item becomes a working project.
 - Email: azeemaslamansari321@gmail.com
 
 Open to **Junior Data Engineer** and **Associate AI/ML** roles. Happy to talk about data pipelines, RAG, or the data behind AI products.
+
+
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Azeem48937&show_icons=true&theme=tokyonight"
+    alt="GitHub Statistics"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azeem48937&layout=compact&theme=tokyonight"
+    alt="Most Used Languages"
+  />
+</p>
+
