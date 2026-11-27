@@ -68,19 +68,3 @@ Open to **Junior Data Engineer** and **Associate AI/ML** roles. Happy to talk ab
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Azeem48937&show_icons=true&theme=tokyonight"
-    alt="GitHub Statistics"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azeem48937&layout=compact&theme=tokyonight"
-    alt="Most Used Languages"
-  />
-</p>
-
