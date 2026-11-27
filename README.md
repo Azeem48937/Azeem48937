@@ -33,8 +33,6 @@ An end-to-end pipeline that collects hourly weather for five Pakistani cities fr
   <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" height="45"/>
   <img src="https://skillicons.dev/icons?i=django" alt="Django" height="45"/>
 </p>
-| Area | Tools |
-|---|---|
 | Languages | Python, SQL |
 | Data | PostgreSQL, pandas, Parquet, JSON APIs |
 | Pipelines | Custom ETL in Python, validation and quarantine, idempotent loads |
